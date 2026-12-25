@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>รชต ใยอ่อน — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="nav"> <!-- แถบบาร์ -->
+    <div class="container nav-inner">
+      <a href="#top" class="logo">Profile<span>.</span></a>
+      <nav class="nav-links">
+        <a href="#about">เกี่ยวกับ</a>
+        <a href="#skills">ทักษะ</a>
+        <a href="#contact" class="btn btn-small">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top"> <!-- ส่วนหลัก -->
+    <section class="hero container" id="about">
+      <div class="profile-card">
+        <div class="avatar-wrap">
+          <img src="https://placehold.co/320x320/e0e7ff/3730a3?text=Profile" alt="รูปโปรไฟล์" class="avatar" />
+          <span class="status-dot" title="พร้อมรับงาน"></span>
+        </div>
+
+        <div class="profile-info">
+          <p class="eyebrow">สวัสดีครับ 👋 ผมชื่อ</p>
+          <h1 class="name">รชต ใยอ่อน</h1>
+          <p class="role">Front-end Developer · วิทยาการคอมพิวเตอร์</p>
+          <p class="bio">
+            นักศึกษาปี 3 สาย Web & AI Developer ที่ชื่นชอบการออกแบบและพัฒนาเว็บให้สวยงาม ใช้งานง่าย และเข้าถึงได้จริง
+            มีประสบการณ์ทำโปรเจกต์ UI/UX และเว็บแอปฯ มากกว่า 3 ปี พร้อมเรียนรู้สิ่งใหม่และทำงานเป็นทีมเสมอ
+            ตอนนี้กำลังต่อยอดโปรเจกต์สร้างโปรแกรมปรับแต่ง Desktop Windows ที่มีโมเดลตัวละคร 3D และขับเคลื่อนด้วย AI
+            Agent
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="icon" aria-hidden="true">✉️</span>
+              <a href="mailto:somchai@example.com">----@example.com</a>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">📞</span>
+              <a href="tel:0xxxxxxxxxx">0xx-xxx-xxxx</a>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">📍</span>
+              <span>กรุงเทพมหานคร, ประเทศไทย</span>
+            </li>
+            <li>
+              <span class="icon" aria-hidden="true">💻</span>
+              <a href="https://github.com/" target="_blank" rel="noopener">github.com/---</a>
+            </li>
+          </ul>
+
+          <div class="cta-row">
+            <a href="#contact" class="btn">ติดต่อผม</a>
+            <a href="#skills" class="btn btn-ghost">ดูทักษะ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills Section ===== -->
+    <section class="section container" id="skills">
+      <h2 class="section-title">ทักษะ <span>(Skills)</span></h2>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <h3>Front-end</h3>
+          <ul class="chips">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3>Back-end &amp; Tools</h3>
+          <ul class="chips">
+            <li>PHP</li>
+            <li>MySQL</li>
+            <li>Git</li>
+            <li>XAMPP</li>
+          </ul>
+        </article>
+
+        <article class="skill-card">
+          <h3>Soft Skills</h3>
+          <ul class="chips">
+            <li>AI Vibe Coding</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="bars">
+        <div class="bar">
+          <div class="bar-label"><span>HTML &amp; CSS</span><span>90%</span></div>
+          <div class="bar-track">
+            <div class="bar-fill" style="--w: 90%"></div>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="bar-label"><span>JavaScript</span><span>80%</span></div>
+          <div class="bar-track">
+            <div class="bar-fill" style="--w: 80%"></div>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="bar-label"><span>PHP &amp; MySQL</span><span>75%</span></div>
+          <div class="bar-track">
+            <div class="bar-fill" style="--w: 75%"></div>
+          </div>
+        </div>
+        <div class="bar">
+          <div class="bar-label"><span>AI Vibe Coding</span><span>85%</span></div>
+          <div class="bar-track">
+            <div class="bar-fill" style="--w: 85%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact Form ===== -->
+    <section class="section container" id="contact">
+      <h2 class="section-title">ติดต่อ <span>(Contact)</span></h2>
+      <p class="section-sub">มีโปรเจกต์หรือคำถาม? ส่งข้อความหาผมได้เลยครับ</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">ชื่อ-นามสกุล</label>
+            <input type="text" id="name" name="name" placeholder="ชื่อ-นามสกุล" autocomplete="name" />
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">อีเมล</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+            <small class="error-msg" aria-live="polite"></small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="subject">หัวข้อเรื่อง</label>
+          <input type="text" id="subject" name="subject" placeholder="เรื่องที่ต้องการติดต่อ" />
+          <small class="error-msg" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="message">ข้อความ</label>
+          <textarea id="message" name="message" rows="5" placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+          <small class="error-msg" aria-live="polite"></small>
+        </div>
+
+        <p class="form-alert" id="formAlert" role="alert" hidden>กรุณากรอกข้อมูลให้ครบถ้วน</p>
+
+        <button type="submit" class="btn btn-submit">ส่งข้อความ</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 รชต ใยอ่อน · สร้างด้วย HTML, CSS และ JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
